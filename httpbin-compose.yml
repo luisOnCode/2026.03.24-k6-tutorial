@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  httpbin:
+    image: kennethreitz/httpbin
+    ports:
+      - "8280:80" # Mantemos essa porta exposta caso você queira acessar via navegador na sua máquina
+
+  k6:
+    image: grafana/k6:latest
+    volumes:
+      - ./:/scripts # Aqui está o "túnel" mapeando a sua pasta raiz inteira para dentro do container
+    depends_on:
+      - httpbin

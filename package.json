@@ -1,0 +1,23 @@
+{
+  "name": "2026.03.24-k6-tutorial",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luisOnCode/2026.03.24-k6-tutorial.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/luisOnCode/2026.03.24-k6-tutorial/issues"
+  },
+  "homepage": "https://github.com/luisOnCode/2026.03.24-k6-tutorial#readme",
+  "devDependencies": {
+    "@types/k6": "^1.6.0"
+  }
+}
